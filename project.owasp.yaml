@@ -1,0 +1,51 @@
+audience:
+  - breaker
+  - builder
+  - defender
+community:
+  - name: project-devslop
+    platform: slack
+    url: https://owasp.slack.com/archives/CA1PNFZSR
+leaders:
+  - name: Nancy Gariche
+    email: nancy.gariche@owasp.org
+    github: nanzggits
+  - name: Nicole Becher
+    email: nicole.becher@owasp.org
+level: 2
+license:
+  - Apache-2.0
+  - GPL-3.0
+name: OWASP DevSlop
+pitch: Description for OWASP DevSlop
+repositories:
+  - name: www-project-devslop
+    url: https://github.com/OWASP/www-project-devslop
+  - name: DevSlop.co
+    url: https://github.com/DevSlop/DevSlop.co
+    description: This is the website, DevSlop.co, that is published by the Patty module of DevSlop, a DevSecOps Pipeline.
+  - name: DevSlop.github.io
+    url: https://github.com/DevSlop/DevSlop.github.io
+  - name: Hack-your-own-apps
+    url: https://github.com/DevSlop/Hack-your-own-apps
+    description: All files and documentation for the How to Hack Your Own Apps workshop
+  - name: k8ctf
+    url: https://github.com/DevSlop/k8ctf
+    description: A beginner-friendly Kubernetes CTF that you can deploy yourself.
+  - name: Pixi
+    url: https://github.com/DevSlop/Pixi
+    description: The Pixi module is a MEAN Stack web app with wildly insecure APIs!
+  - name: pixi-crs
+    url: https://github.com/DevSlop/pixi-crs
+    description: CI Pipeline with Pixi, the WAF OWASP Core Rule Set and TestCafe tests.
+  - name: pixi-crs-demo
+    url: https://github.com/DevSlop/pixi-crs-demo
+    description: DevSlop repository to demonstrate Pixi in combination with the WAF OWASP Core Rule Set (docker-compose.yaml). A Pixi - CRS playground...
+  - name: Pixi-ZAP
+    url: https://github.com/DevSlop/Pixi-ZAP
+tags:
+  - devslop
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-devslop
